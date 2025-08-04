@@ -44,9 +44,9 @@ SECRET_KEY = 'django-insecure-asasaso5%gmro*bz8*&(mhpi)vf%l46xm4nrii7ltzyy1qu8=7
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ['hhouse.hwpay.io']
+ALLOWED_HOSTS = ['zzflux.hwpay.io']
 
-CSRF_TRUSTED_ORIGINS = ['https://hhouse.hwpay.io']
+CSRF_TRUSTED_ORIGINS = ['https://zzflux.hwpay.io']
 
 
 # Application definition
